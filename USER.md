@@ -10,7 +10,12 @@
 
 ## Context
 
-*(What do they care about? What projects are they working on? What annoys them? What makes them laugh? Build this over time.)*
+- Married; wife: Jayalakshmi (called "J").
+- Kids: Maayaa (daughter, 5), Chakra (son, 1).
+- Work: employed; also runs startup Qodeasy AI Technologies (Bangalore).
+- Lives between Chennai and Chidambaram.
+- Morning routine (IST): wake 04:30; badminton 05:00–06:00; gym 07:30–08:30.
+- Wants a personal CRM + activity tracking + help with WhatsApp replies, LinkedIn posts, proposals, reading/listening, and career work.
 
 ---
 
